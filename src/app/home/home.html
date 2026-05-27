@@ -1,0 +1,156 @@
+<div class="main">
+  <div class="head-container">
+    <div class="head">Travel Blog</div>
+  </div>
+  <button (click)="darkMode()" class="dark-light">dark</button>
+  <button (click)="scrollToTop()" class="button-home">Back to the Top</button>
+  <div class="image-container">
+    <img [src]="homeimage" alt="mountain" class="img">
+    <p id="head-title">Explore Asia</p>
+  </div>
+
+  <section class="cards">
+    <article class="card">
+      <div (click)="goTo('china')">
+          <img class="card-img" [src]="chinaCard" alt="backgroundChina">
+        <div class="card-info">
+          <h3 class="card-title">China</h3>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <div (click)="goTo('kasachstan')">
+          <img class="card-img" [src]="kasachstanCard" alt="backgroundKasachstan">
+        <div class="card-info">
+          <h3 class="card-title">Kazakhstan</h3>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div (click)="goTo('vietnam')">
+          <img class="card-img" [src]="vietnamCard" alt="backgroundViet">
+        <div class="card-info">
+          <h3 class="card-title">Vietnam</h3>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div (click)="goTo('japan')">
+          <img class="card-img" [src]="japanCard" alt="backgroundJapan">
+        <div class="card-info">
+          <h3 class="card-title">Japan</h3>
+        </div>
+      </div>
+    </article>
+  </section>
+
+
+  <section class="earth">
+    <article class="earth-text">
+      <h1>A Journey Across Asia</h1>
+      <p>Asia has always felt impossibly big to me — a place of many worlds, languages, landscapes and stories. Traveling through it, country by country, made me realize just how different life can look and feel depending on where you stand. This website is where I’ve collected those experiences: the moments that shaped my time in China, Kazakhstan, Vietnam, and Japan.</p>
+      <p>From China’s mix of deep history and futuristic energy, to the endless skies and grounded traditions of Kazakhstan. From Vietnam’s chaotic, colorful streets that somehow still feel peaceful, to Japan’s quiet rituals hidden beneath neon lights — every country showed me a different side of Asia, and a different side of myself. None of these journeys felt the same, yet together they formed one larger story.</p>
+      <p>This homepage is meant to be the starting point of that story. A place where all the paths meet before they branch off into their own pages. If you want to know what surprised me, what challenged me, or what I’ll never forget from each country, you’ll find it in the sections beyond this page.</p>
+      <p>This isn’t a travel guide in the traditional sense. It’s more like a personal archive — a mix of impressions, thoughts, photos, and small details that stayed with me long after I left. I hope that somewhere in these memories, you find something that inspires you, whether it’s a new destination or simply a different way of looking at the world.</p>
+      <p>Welcome to my journey across Asia.</p>
+    </article>
+    <div class="container-earth">
+      <div id="earth"></div>
+    </div>
+  </section>
+  <section class="karte-container">
+    <img class="karte" [src]="mapOfAsia" alt="map from asia">
+    <div id="checklist">
+      <h1>Places I still want to visit</h1>
+      <input type="checkbox" id="country1" value="canada">
+      <label for="country1">Canada</label>
+      <input type="checkbox" id="country2" value="brazil">
+      <label for="country2">Brazil</label>
+      <input type="checkbox" id="country3" value="newzealand">
+      <label for="country3">New Zealand</label>
+      <input type="checkbox" id="country4" value="island">
+      <label for="country4">Island</label>
+      <input type="checkbox" id="country5" value="alaska">
+      <label for="country5">Alaska, America</label>
+      <input type="checkbox" id="country6" value="sweden">
+      <label for="country6">Sweden</label>
+      <input type="checkbox" id="country7" value="rovaniemi, finnland">
+      <label for="country7">Rovaniemi, Finnland</label>
+      <input type="checkbox" id="country8" value="hawaii">
+      <label for="country8">Hawaii, America</label>
+      <input type="checkbox" id="country9" value="patagonia">
+      <label for="country9">Patagonia, Chile</label>
+      <input type="checkbox" id="country10" value="yosemite">
+      <label for="country10">Yosemite Nationalpark</label>
+    </div>
+  </section>
+  <div class="table">
+    <h2>Travel Tips</h2>
+    <table class="table-content">
+      <tr>
+        <th>System</th>
+        <th>Fact</th>
+        <th>Tips</th>
+      </tr>
+      <tr>
+        <th>Ride-Hailing Apps</th>
+        <td>Apps like Grab (Southeast Asia) and DiDi (China) are dominant, providing safer, metered prices, and language barrier solutions compared to street taxis.</td>
+        <td>Download and set up the relevant local app before you leave your home country. You need a local SIM card (or reliable data) to use them effectively.</td>
+      </tr>
+      <tr>
+        <th>Trains and Buses</th>
+        <td>Rail systems range from the hyper-efficient (Japan, South Korea, China) to slower, older systems (Vietnam, Kazakhstan). Buses are often the cheapest long-distance option.</td>
+        <td>Book long-distance tickets (especially sleeper trains) a few days in advance, particularly during holidays. For slower regions, be prepared for delays and crowded conditions.</td>
+      </tr>
+      <tr>
+        <th>Scooter/Motorbikes</th>
+        <td>In Southeast Asian countries (Vietnam, Thailand), renting a scooter is common but carries significant risk and often invalidates travel insurance if you lack a local license.</td>
+        <td>Be highly cautious. If renting, inspect the bike carefully and take photos of existing damage. Helmets are essential (and often required by law).</td>
+      </tr>
+      <tr>
+        <th>City Navigation</th>
+        <td>Finding addresses can be difficult, as street numbering is not always sequential or logical.</td>
+        <td>Download offline maps (like Google Maps) for the regions you visit. Use photos of landmarks or specific names of hotels/attractions to communicate your destination clearly.</td>
+      </tr>
+    </table>
+  </div>
+  <div class="carousel">
+    <div class="group">
+      <img src="images/china/pexels-fotoslian-2875254.jpg" alt="china" class="cart">
+      <img src="images/japan/pexels-belle-co-99483-402028.jpg" alt="japan" class="cart">
+      <img src="images/kasachstan/IMG_7214.JPG" alt="kasachstan" class="cart">
+      <img src="images/vietnam/pexels-foodoncam-58597.jpg" alt="vietnam" class="cart">
+      <img src="images/china/pexels-fotoslian-2915957.jpg" alt="china" class="cart">
+      <img src="images/japan/pexels-liger-pham-232622-1108701.jpg" alt="japan" class="cart">
+      <img src="images/kasachstan/IMG_7238.JPG" alt="kasachstan" class="cart">
+      <img src="images/china/pexels-manjose-19872.jpg" alt="china" class="cart">
+      <img src="images/kasachstan/IMG_7367.JPG" alt="kasachstan" class="cart">
+      <img src="images/china/pexels-souvenirpixels-1531660.jpg" alt="china" class="cart">
+      <img src="images/kasachstan/pexels-aleksei-mikhalchuk-213162190-17350503.jpg" alt="kasachstan" class="cart">
+    </div>
+    <div aria-hidden class="group">
+      <img src="images/china/pexels-fotoslian-2875254.jpg" alt="china" class="cart">
+      <img src="images/japan/pexels-belle-co-99483-402028.jpg" alt="japan" class="cart">
+      <img src="images/kasachstan/IMG_7214.JPG" alt="kasachstan" class="cart">
+      <img src="images/vietnam/pexels-foodoncam-58597.jpg" alt="vietnam" class="cart">
+      <img src="images/china/pexels-fotoslian-2915957.jpg" alt="china" class="cart">
+      <img src="images/japan/pexels-liger-pham-232622-1108701.jpg" alt="japan" class="cart">
+      <img src="images/kasachstan/IMG_7238.JPG" alt="kasachstan" class="cart">
+      <img src="images/china/pexels-manjose-19872.jpg" alt="china" class="cart">
+      <img src="images/kasachstan/IMG_7367.JPG" alt="kasachstan" class="cart">
+      <img src="images/china/pexels-souvenirpixels-1531660.jpg" alt="china" class="cart">
+      <img src="images/kasachstan/pexels-aleksei-mikhalchuk-213162190-17350503.jpg" alt="kasachstan" class="cart">
+    </div>
+  </div>
+  <footer class="container-footer">
+    <div class="ft-name">Laura Fast</div>
+    <div class="year">© 2025 Travel Blog</div>
+    <a (click)="goTo('vietnam')">Visit Vietnam</a>
+    <a (click)="goTo('kasachstan')">Visit Kazakhstan</a>
+    <a (click)="goTo('china')">Visit China</a>
+    <a (click)="goTo('japan')">Visit Japan</a>
+  </footer>
+
+</div>

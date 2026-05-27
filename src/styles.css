@@ -1,1 +1,8 @@
 /* You can add global styles to this file, and also import other style files */
+/*.dark-light {*/
+/*  left: 77rem !important;*/
+/*}*/
+body.dark-mode{
+  background-color: #292828e7 !important;
+  color: white !important;
+}

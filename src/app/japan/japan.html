@@ -1,0 +1,69 @@
+<header class="header">
+  <div class="head-container">
+    <div class="head">Travel Blog</div>
+  </div>
+  <button (click)="goTo('')" class="button-home">back home</button>
+  <!--
+  <div class="dropdown">about</div>
+  -->
+  <div class="title-japan">Welcome to Japan</div>
+  <div>
+    <img class="head-china" [src]="japan" alt="japan">
+  </div>
+</header>
+<section id="first-section">
+  <article class="first-artcile">
+    <h2>My Journey into the Quiet Storm of Japan</h2>
+    <p>I stepped off the plane in Tokyo and felt immediately immersed in two worlds. On one hand, there was the dazzling, non-stop future: neon signs flashing 24 hours a day, trains arriving with impossible punctuality, and robotic efficiency in every interaction. On the other, there was a profound, quiet past: perfectly manicured moss gardens, silent rituals at ancient shrines, and the deep reverence for centuries-old traditions. Japan felt like a country constantly negotiating between the two.</p>
+    <p>My journey was defined by these contrasts. I spent one morning navigating the sensory overload of Shibuya Crossing, a human tide washing over the asphalt, only to spend the afternoon in a silent, perfectly raked rock garden in Kyoto, where every stone seemed placed for meditation. The pace demanded precision—making sure I understood the complex subway maps, using the correct honorifics, and always being mindful of space and quiet respect.</p>
+    <p>Traveling on the Shinkansen (bullet train) was an experience in itself—a feeling of moving through the landscape at incredible speed, yet inside the carriage, there was complete, almost sacred silence. It was in these moments, watching Mount Fuji drift by the window, that I felt I was really grasping the Japanese aesthetic: the pursuit of perfection and stillness amidst breathtaking motion.</p>
+  </article>
+</section>
+<section id="second-section">
+  <article class="second-article">
+    <h2>Looking Back on the Journey</h2>
+    <p>This section of my blog is dedicated to the incredible discipline and beauty I witnessed in Japan. It’s where I’ve collected snapshots of the urban chaos that somehow feels calm, and the quiet dignity found in everyday life. It’s not a guide to finding the cheapest ramen; it’s a personal archive of the moments that redefined my understanding of efficiency, aesthetics, and respect.</p>
+    <p>Japan is a country that rewards those who pay attention. It taught me that reverence doesn't just belong in temples—it belongs in how you wrap a gift, how you serve a customer, and how you honor silence on a train. It’s a place that forces you to slow down and notice the details, even when the world around you is moving at 300 kilometers per hour.</p>
+    <p>I left with a deep appreciation for the culture of omotenashi (wholehearted hospitality) and the sense that I had only just scratched the surface. If I could give one piece of advice to anyone visiting, it would be this: Don't just look at the sights; look at the behavior. Learn the small rules, respect the silence, and you will unlock a deeper, more rewarding experience than you could ever find in a guidebook.</p>
+  </article>
+</section>
+<section class="slide-container">
+  <div class="slider-wrapper">
+    <div class="slider">
+      <img id="slide-1" [src]="cityLights" alt="city-lights">
+      <img id="slide-2" [src]="nature" alt="nature">
+      <img id="slide-3" [src]="traditionalHouse" alt="traditional-houses">
+      <img id="slide-4" [src]="toriGatesKyoto" alt="tori-gates-kyoto">
+      <img id="slide-5" [src]="tokyoFromAbove" alt="tokyo-from-above">
+
+    </div>
+    <div class="slider-nav">
+      <a href="#slide-1"></a>
+      <a href="#slide-2"></a>
+      <a href="#slide-3"></a>
+      <a href="#slide-4"></a>
+      <a href="#slide-5"></a>
+    </div>
+  </div>
+</section>
+<section class="featured">
+  <button (click)="goTo('china')" class="feature">Explore China
+    <img class="feature-img" [src]="china" alt="china">
+  </button>
+
+  <button (click)="goTo('kasachstan')" class="feature">Explore Kazakhstan
+    <img class="feature-img" [src]="kasachstan" alt="kasachstan">
+  </button>
+  <button (click)="goTo('vietnam')" class="feature">Explore Vietnam
+    <img class="feature-img" [src]="vietnam" alt="vietnam">
+  </button>
+</section>
+
+<footer class="container-footer">
+  <div class="ft-name">Laura Fast</div>
+  <div class="year">© 2025 Travel Blog</div>
+  <a (click)="goTo('')">Home Page</a>
+  <a (click)="goTo('vietnam')">Visit Vietnam</a>
+  <a (click)="goTo('kasachstan')">Visit Kazakhstan</a>
+  <a (click)="goTo('china')">Visit China</a>
+</footer>

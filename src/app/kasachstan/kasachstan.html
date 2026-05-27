@@ -1,0 +1,70 @@
+
+<body>
+<header class="header">
+  <div class="head-container">
+    <div class="head">Travel Blog</div>
+  </div>
+  <button (click)="goTo('')" class="button-home">back home</button>
+  <!--
+  <div class="dropdown">about</div>
+  -->
+  <div class="title-kasachstan">Welcome to Kazakhstan</div>
+  <div>
+    <img class="head-china" [src]="lake" alt="lake">
+  </div>
+</header>
+<section id="first-section">
+  <article class="first-article">
+    <h2>My Journey Through the Heart of Central Asia</h2>
+    <p>I had heard people describe Kazakhstan as endless open steppe and silent deserts, but being there in person felt completely different. The country has this calm, wild beauty that’s hard to put into words — huge skies, golden grasslands, and mountains that look unreal when the sunlight touches them. Every place I visited had a surprising mix of old traditions and modern life, like two worlds living side by side.</p>
+    <p>I spent mornings wandering through open-air markets, listening to the calls of vendors selling dried fruits, fresh bread, and spices I’d never seen before. I tasted traditional dishes like beshbarmak, a comforting mix of meat and noodles, and sipped green tea with locals who welcomed me with warmth and curiosity. The mountains in the east, the Tian Shan range, were a highlight — their snow-capped peaks contrasting sharply with the golden grasslands below. Hiking through hidden valleys, I felt completely disconnected from the rush of modern life and yet deeply connected to the rhythm of nature.</p>
+    <p>Every day brought a new surprise: a nomadic festival in a small village, a spontaneous conversation with someone sharing stories of their childhood, or just a quiet sunset over the steppe that made time feel suspended. The mix of modern cities and untouched wilderness was breathtaking. It made me realize that Kazakhstan isn’t just a place to visit; it’s a country to experience, to feel, and to let leave its mark on you.</p>
+  </article>
+  <section class="slide-container">
+    <div class="slider-wrapper">
+      <div class="slider">
+        <img id="slide-1" [src]="lake2" alt="lake">
+        <img id="slide-2" [src]="blackCanyon" alt="blackCanyon">
+        <img id="slide-3" [src]="canyon" alt="canyon">
+        <img id="slide-4" [src]="canyon2" alt="canyon2">
+        <img id="slide-5" [src]="blackCanyon2" alt="black-canyon">
+      </div>
+      <div class="slider-nav">
+        <a href="#slide-1"></a>
+        <a href="#slide-2"></a>
+        <a href="#slide-3"></a>
+        <a href="#slide-4"></a>
+        <a href="#slide-5"></a>
+      </div>
+    </div>
+  </section>
+</section>
+<section id="second-section">
+  <article class="second-article">
+    <h2>Looking Back on the Journey</h2>
+    <p>This blog section is where I’m collecting my memories from Kazakhstan: the places that left me speechless, the small cultural moments I didn’t expect, and the things I learned while traveling through a country that felt both familiar and completely new at the same time. It’s not a full travel guide — more like a personal snapshot of what it’s like to really be there.</p>
+    <p>Kazakhstan taught me to appreciate contrasts: cities buzzing with life yet serene landscapes that demand stillness; centuries-old traditions alongside striking modern architecture; the boundless openness of the land alongside the warmth and closeness of the people. Each day felt like a new lesson, and every encounter was a reminder of how much there is to discover when you travel slowly and openly.</p>
+    <p>I left Kazakhstan with more than memories — I left with a sense of wonder and gratitude, and the feeling that even after leaving, the country’s vast horizons and rich culture would stay with me forever. If I could give one piece of advice to anyone visiting, it would be this: take your time, look closely, and let yourself be surprised. Kazakhstan rewards curiosity in ways you’ll never forget.</p>
+  </article>
+</section>
+<section class="featured">
+  <button (click)="goTo('china')" class="feature">Explore China
+    <img class="feature-img" [src]="china" alt="china">
+  </button>
+
+  <button (click)="goTo('vietnam')" class="feature">Explore Vietnam
+    <img class="feature-img" [src]="vietnam" alt="vietnam">
+  </button>
+  <button (click)="goTo('japan')" class="feature">Explore Japan
+    <img class="feature-img" [src]="japan" alt="japan">
+  </button>
+</section>
+
+<footer class="container-footer">
+  <div class="ft-name">Laura Fast</div>
+  <div class="year">© 2025 Travel Blog</div>
+  <a (click)="goTo('')">Home Page</a>
+  <a (click)="goTo('vietnam')">Visit Vietnam</a>
+  <a (click)="goTo('japan')">Visit Japan</a>
+  <a (click)="goTo('china')">Visit China</a>
+</footer>
